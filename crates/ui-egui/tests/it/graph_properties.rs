@@ -1,7 +1,7 @@
 use egui::{Event, Key, Modifiers, PointerButton, vec2};
 use egui_kittest::{
     Harness,
-    kittest::{By, NodeT, Queryable},
+    kittest::{By, Queryable},
 };
 use materialcraft_engine::{
     Session,
